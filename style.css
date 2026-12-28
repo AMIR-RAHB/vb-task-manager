@@ -3,6 +3,15 @@ body{
     height: 100vh;
     box-sizing: border-box;
     font-family: 'Courier New', Courier, monospace;
+    background-color: #e8e6e1;
+}
+.task-logo{
+    background-color: inherit;
+    font-style: italic;
+    color: #2563eb;
+    padding: 1rem;
+    border: solid 5px #174ab8;
+    border-radius: 20px;
 }
 .navbar{
     display: flex;
@@ -17,17 +26,59 @@ body{
 }
 .btn{
     padding: 1rem;
-    border: 1px solid black;
+    border: 1px solid transparent;
+    border-radius: 10px;
     text-align: center;
     color: gold;
     font-weight: bolder;
     background-color: blue;
     cursor: pointer;
 }
+.add-btn{
+    background-color: #3B82F6;
+    color: #ffffff;
+}
+.dlt-btn{
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.cng-btn{
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+.dg-btn{
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+.dn-btn{
+    background-color: #dcfce7;
+    color: #15803d;
+}
 .task-container{
     display: flex;
     flex-direction: column;
     gap: 1rem;
+}
+.tsk{
+    color: #ffffff;
+    background-color: #091d92;
+    padding: 1rem;
+    border: solid 1px transparent;
+    border-radius: 10px;
+}
+.dng{
+    color: #ffffff;
+    background-color: #1e8f0a;
+    padding: 1rem;
+    border: solid 1px transparent;
+    border-radius: 10px;
+}
+.don{
+    color: #ffffff;
+    background-color: rgba(238, 202, 2, 0.987);
+    padding: 1rem;
+    border: solid 1px transparent;
+    border-radius: 10px;
 }
 .situation{
     width: 100vw;
@@ -41,19 +92,26 @@ body{
     width: 100%;
     height: auto;
     display: flex;
-    padding: 1rem;
 }
 .hidden{
     display: none;
 }
 .card{
-    border: 1px solid #000;
+    border: solid 3px #091d92;
     text-align: center;
     border-radius: 10%;
     padding: 1rem;
-    background-color: yellow;
+    color: #091d92;
+    background-color: #e0e7ff;
+
 }
 .card textarea{
-    border: none;
+
     background-color: #2cdd3b50;
+    border: solid 1px #091d92;
+    text-align: center;
+    border-radius: 10px;
+    padding: 1rem;
+    color: #091d92;
+    background-color: #e0e7ff;
 }
